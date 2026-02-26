@@ -6,7 +6,7 @@ This backend service links multiple contact records (email/phone) that belong to
 **POST** `/identify`  
 `http://localhost:3000/identify`
 
-## 🛠 Tech Stack
+##  Tech Stack
 Node.js • Express • PostgreSQL
 
 ##  Setup
@@ -47,5 +47,5 @@ Open:
 http://localhost:3000
 ```
 
-## 👨‍💻 Author
+##  Author
 Prathamesh Chaudhari
